@@ -1,241 +1,241 @@
-material,critical_temp,subfamily,family,low_confidence,used_ambiguous_fallback,vF_predicted_ms,coherence_length,upper_critical_field,physically_implausible,is_hydride
-Cs1V3Sn0.35Sb4.65,4.1,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.051082484853317e-07,0.0008988135801309,False,False
-Ba2Ca0.2Y0.8Zn0.06Cu2.94O6.45,31.0,cuprate_YBCO,Cuprates,False,False,273400,1.2155735484895121e-08,2.227272164661358,False,False
-Bi0.75Pb0.25,8.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.101179773487324e-07,0.0034220148202485,False,False
-Ce0.1Nd1.9Cu1O4,2.4,cuprate_electron_doped,Cuprates,False,False,230000,1.320872866485342e-07,0.0188631289524476,False,False
-Nb(BRh)2,7.6,conventional_NbTi,Conventional / Alloys,False,False,760000,1.3783021215499224e-07,0.0173239500275082,False,False
-Nb5Se4,1.85,conventional_NbTi,Conventional / Alloys,False,False,760000,5.662214120961841e-07,0.001026510023704,False,False
-SmFeAsO6,55.0,iron_1111,Iron-based,False,False,138000,3.458285323161622e-09,27.517826524476263,False,False
-Nb5Re24,8.7,conventional_NbTi,Conventional / Alloys,False,False,760000,1.2040340372160238e-07,0.0227016928251749,False,False
-Ba2Ca0.83Tl1.17Cu2O6.75,103.0,cuprate_Tl_based,Cuprates,False,False,320000,4.2821036786017e-09,17.94822127361675,False,False
-CaSn6,1.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.908418322146046e-06,9.036257884718838e-05,False,False
-K0.33Ba0.67Fe1.84Co0.16As2,28.0,iron_122,Iron-based,False,False,121500,5.9808467060112694e-09,9.200478803411745,False,False
-NaFeAs3,10.0,iron_111,Iron-based,False,False,109000,1.502349312489415e-08,1.4581222142503407,False,False
-CrGeTe3,6.5,chalcogenide,Chalcogenide,False,False,95000,2.0144415622652703e-08,0.8110104029498347,False,False
-Mg2B3O2,18.3,MgB2_type,Mg-B related,False,False,560000,4.217755126054406e-08,0.1850005620125081,False,False
-Ba2CuHgO6,97.0,cuprate_Hg_based,Cuprates,False,False,290000,4.120697064427602e-09,19.381812819123137,False,False
-TaTe2,2.5,chalcogenide,Chalcogenide,False,False,95000,5.237548061889704e-08,0.1199719530990879,False,False
-Rb0.82Fe1.68Se2,32.0,iron_11,Iron-based,False,False,95000,4.091834423351331e-09,19.65620479575457,False,False
-Ba2Y1Zn0.06Cu2.94O6.6,32.0,cuprate_YBCO,Cuprates,False,False,273400,1.1775868750992146e-08,2.3732848039679824,False,False
-Al2W3C,10.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.48094381878986e-07,0.0053468981566383,False,False
-Ba2Ca0.15Y0.85Cu3O7,75.0,cuprate_YBCO,Cuprates,False,False,273400,5.024370667089983e-09,13.036842795234277,False,False
-Ca2.8Ce0.2Sn13Rh4,8.0,heavy_fermion_Ce,Heavy Fermion,False,False,7595,1.3085255766464574e-09,192.2079469594105,False,False
-Ce0.15Nd0.85Cu1O4,22.0,cuprate_electron_doped,Cuprates,False,False,230000,1.4409522179840094e-08,1.585026807809833,False,False
-InAs,12.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.017027494951105e-07,0.0080893222211781,False,False
-Sr0.2La1.45Nd0.4Cu1O4,12.0,cuprate_LSCO,Cuprates,False,False,245000,2.8140334981644244e-08,0.4156016333129854,False,False
-Hf(VGa2)2,3.9,conventional_A15,Conventional / Alloys,False,False,850000,3.003991803378035e-07,0.0036470211753411,False,False
-SrCaCuBiO5,110.0,cuprate_BSCCO,Cuprates,False,False,304000,3.8091258631925125e-09,22.682197382796303,False,False
-Ba2YCu2O7,90.0,cuprate_YBCO,Cuprates,False,False,273400,4.1869755559083205e-09,18.773053625137354,False,False
-Sr0.154La1.846Cu1O4,35.0,cuprate_LSCO,Cuprates,False,False,245000,9.648114850849454e-09,3.5355000056139385,False,False
-NbBRu,3.1,conventional_NbTi,Conventional / Alloys,False,False,760000,3.379063265735293e-07,0.0028823261732055,False,False
-LaFeAsO2,26.0,iron_1111,Iron-based,False,False,138000,7.315603568226509e-09,6.149438258031722,False,False
-BaYCu3O7,100.0,cuprate_YBCO,Cuprates,False,False,273400,3.768278000317487e-09,23.176609413749823,False,False
-AlAuO2,3.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,8.269812729299533e-07,0.0004812208340974,False,False
-K0.8Fe1Se2,31.0,iron_11,Iron-based,False,False,95000,4.2238290821691165e-09,18.44688750851576,False,False
-Sr0.126La1.874Cu1O4,32.0,cuprate_LSCO,Cuprates,False,False,245000,1.055262561811659e-08,2.955389392447897,False,False
-NbGe2,2.0,conventional_A15,Conventional / Alloys,False,False,850000,5.857784016587168e-07,0.000959111420208,False,False
-Sr0.163La1.837Cu1O4,38.5,cuprate_LSCO,Cuprates,False,False,245000,8.771013500772232e-09,4.277955006792865,False,False
-Ca0.73La0.27Fe2As2,44.0,iron_122,Iron-based,False,False,121500,3.805993358370808e-09,22.71954969822084,False,False
-Pr(Sn3Os)4,1.85,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.3410507128593836e-06,0.0001829975894109,False,False
-LaAlSi,2.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,9.923775275159438e-07,0.0003341811347898,False,False
-In0.12Au0.88,0.1,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.48094381878986e-05,5.346898156638366e-07,False,False
-Nb1Sn0.14Se1.71,8.6,conventional_A15,Conventional / Alloys,False,False,850000,1.3622753526946905e-07,0.0177339701596472,False,False
-Nb5(SeS)2,3.4,conventional_NbTi,Conventional / Alloys,False,False,760000,3.0809106246410025e-07,0.0034671894445636,False,False
-Nb5.2Re23.8,8.8,conventional_NbTi,Conventional / Alloys,False,False,760000,1.1903518322476597e-07,0.0232265701199834,False,False
-SnSe2,4.8,chalcogenide,Chalcogenide,False,False,95000,2.7278896155675546e-08,0.4422646079044778,False,False
-Sr0.16La1.85Cu1O4,38.0,cuprate_LSCO,Cuprates,False,False,245000,8.886421573150814e-09,4.167560822944103,False,False
-AlCl3,1.17,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.120464802384496e-06,7.319368886622256e-05,False,False
-Ba2Ca1Tl0.75Cu2.25O7,100.0,cuprate_Tl_based,Cuprates,False,False,320000,4.410566788959751e-09,16.91791994873857,False,False
-SrSn3,5.4,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.594340405166406e-07,0.0015591555024757,False,False
-BaY2CuO5,60.0,cuprate_YBCO,Cuprates,False,False,273400,6.280463333862479e-09,8.343579388949934,False,False
-Y(Sn2Pd)2,4.9,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.063150650591549e-07,0.0012837902474088,False,False
-WS2,8.8,chalcogenide,Chalcogenide,False,False,95000,1.4879397903095746e-08,1.48650048767894,False,False
-La2AgBi3(S3O)2,0.5,chalcogenide,Chalcogenide,False,False,95000,2.618774030944852e-07,0.0047988781239635,False,False
-Nb1Sn0.13Se1.7,5.0,conventional_A15,Conventional / Alloys,False,False,850000,2.343113606634869e-07,0.0059944463763004,False,False
-SrLaAlO4,6.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.938006061571206e-07,0.0021221838783697,False,False
-Ba2Sm1Al0.15Cu2.85O7,56.5,cuprate_YBCO,Cuprates,False,False,273400,6.66951858463272e-09,7.398553140104288,False,False
-NdFeAsO3,41.0,iron_1111,Iron-based,False,False,138000,4.639163238387543e-09,15.291724425667637,False,False
-Nb5Ir3O,10.5,conventional_NbTi,Conventional / Alloys,False,False,760000,9.976282022647056e-08,0.0330672695729361,False,False
-Nb0.99B2,0.13,conventional_NbTi,Conventional / Alloys,False,False,760000,8.057766249061083e-06,5.068815018436466e-06,False,False
-KMoS2,4.6,chalcogenide,Chalcogenide,False,False,95000,2.8464935118965784e-08,0.4061770444122721,False,False
-HfGeTe4,6.5,chalcogenide,Chalcogenide,False,False,95000,2.0144415622652703e-08,0.8110104029498347,False,False
-YNi2(BC19)2,15.0,borocarbide,Conventional / Alloys,False,False,165000,1.5161323337049143e-08,1.4317314072320908,False,False
-Y0.96Sn0.96Pd2.08,5.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.961887637579719e-07,0.0013367245391595,False,False
-NbSi,0.555,conventional_NbTi,Conventional / Alloys,False,False,760000,1.887404706987281e-06,9.23859021333664e-05,False,False
-MgAl2O4,10.8,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.297170202583203e-07,0.0062366220099029,False,False
-VGa41Mo7,9.2,conventional_A15,Conventional / Alloys,False,False,850000,1.2734313079537325e-07,0.0202947976516028,False,False
-Ce1Al0.9Si1.1,17.0,heavy_fermion_Ce,Heavy Fermion,False,False,7595,6.157767419512741e-10,867.9390104885881,False,False
-Nb5Pt3O,3.8,conventional_NbTi,Conventional / Alloys,False,False,760000,2.756604243099845e-07,0.004330987506877,False,False
-In0.3Au0.7,0.45,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.513208486199688e-06,1.0827468767192687e-05,False,False
-La1Bi1Se1.93O0.48F0.52,3.7,chalcogenide,Chalcogenide,False,False,95000,3.5388838256011514e-08,0.2627865660682423,False,False
-La(Sn3Os)4,0.74,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.352626782148459e-06,2.927961430575169e-05,False,False
-NbTe4Ir,0.4,conventional_NbTi,Conventional / Alloys,False,False,760000,2.6187740309448515e-06,4.79887812396352e-05,False,False
-Nb0.9Ni0.1B2,5.3,conventional_NbTi,Conventional / Alloys,False,False,760000,1.976433230901775e-07,0.0084250304063834,False,False
-NaAlGe,1.7000000000000002,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.4593787169352114e-06,0.0001545253567268,False,False
-SN4,50.0,chalcogenide,Chalcogenide,False,False,95000,2.6187740309448516e-09,47.98878123963519,False,False
-Sc3In1B0.93,4.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.202359546974648e-07,0.0008555037050621,False,False
-Ba2Cu4HgO6,92.0,cuprate_Hg_based,Cuprates,False,False,290000,4.344647991842146e-09,17.43518585408207,False,False
-K0.1Ba0.9Bi0.25Pb0.75O3,12.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.0674531823248842e-07,0.0076995333455592,False,False
-YbIn5Co,0.02,conventional_simple_metal,Conventional / Alloys,False,False,1800000,0.0001240471909394,2.1387592626553456e-08,False,False
-Nb3N5,9.25,conventional_NbTi,Conventional / Alloys,False,False,760000,1.1324428241923685e-07,0.0256627505926017,False,False
-Ba2Ca2Tl0.8Cu3Hg0.2O8.33,139.0,cuprate_Tl_based,Cuprates,False,False,320000,3.1730696323451446e-09,32.6871131329578,False,False
-Sr2Ca2Cu3Bi2Pb0.5O11,108.0,cuprate_BSCCO,Cuprates,False,False,304000,3.879665231029411e-09,21.86488845230877,False,False
-Zr0.3Nb0.7Ga1Ni2,1.8,conventional_NbTi,Conventional / Alloys,False,False,760000,5.819497846544115e-07,0.0009717728201026,False,False
-Tl0.6Bi2Te3,2.3,chalcogenide,Chalcogenide,False,False,95000,5.6929870237931574e-08,0.101544261103068,False,False
-Sr3SnO,5.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.961887637579719e-07,0.0013367245391595,False,False
-Ba1.89Sm1.11Cu3O6.95,94.5,cuprate_YBCO,Cuprates,False,False,273400,3.9875957675317325e-09,20.697291621713934,False,False
-TiNbN,14.0,conventional_NbTi,Conventional / Alloys,False,False,760000,7.482211516985291e-08,0.0587862570185531,False,False
-La0.6Y0.4Ni2B2C1,1.9,borocarbide,Conventional / Alloys,False,False,165000,1.196946579240722e-07,0.0229713350227015,False,False
-Fe0.9Ni0.1Te0.5Se0.5,2.0,iron_11,Iron-based,False,False,95000,6.546935077362129e-08,0.0767820499834163,False,False
-YInGe2O7,9.26,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.679204987894017e-07,0.0045848368437616,False,False
-BaYCuO,91.0,cuprate_YBCO,Cuprates,False,False,273400,4.140964835513722e-09,19.19255025552624,False,False
-Sr0.45La1.55Cu1O4,50.0,cuprate_LSCO,Cuprates,False,False,245000,6.753680395594617e-09,7.215306133905998,False,False
-SrLaCuO,40.0,cuprate_LSCO,Cuprates,False,False,245000,8.442100494493273e-09,4.617795925699839,False,False
-La1.9Ce0.1Cu1O4,28.0,cuprate_electron_doped,Cuprates,False,False,230000,1.1321767427017217e-08,2.5674814407498125,False,False
-BaLaTlCuO5,52.0,cuprate_Tl_based,Cuprates,False,False,320000,8.48185920953798e-09,4.574605554138912,False,False
-K0.73Fe1.67Se2,32.0,iron_11,Iron-based,False,False,95000,4.091834423351331e-09,19.65620479575457,False,False
-CePrCuO,21.0,cuprate_electron_doped,Cuprates,False,False,230000,1.5095689902689624e-08,1.444208310421769,False,False
-Al20.25V2Ga0.05,1.74,conventional_A15,Conventional / Alloys,False,False,850000,6.733085076536976e-07,0.0007259514339554,False,False
-K0.37Tl0.63Fe2Se2,29.0,iron_11,Iron-based,False,False,95000,4.515127639560089e-09,16.143426009013275,False,False
-Ba2Y1Cu1O6.6,63.5,cuprate_YBCO,Cuprates,False,False,273400,5.934296063492105e-09,9.345388330859272,False,False
-In2Rh,2.2,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.1277017358135722e-06,0.0002587898707812,False,False
-La0.2Ce0.8Al3,2.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.0786712255608085e-06,0.0002828509124861,False,False
-Fe0.99Te0.45Se0.55,14.0,iron_11,Iron-based,False,False,95000,9.352764396231614e-09,3.7623204491873983,False,False
-NbAs2,2.63,conventional_NbTi,Conventional / Alloys,False,False,760000,3.982926282805858e-07,0.0020745850059777,False,False
-Ba2Ca0.06Y0.94Cu4O8,88.0,cuprate_YBCO,Cuprates,False,False,273400,4.282134091269872e-09,17.94796633000786,False,False
-BaAlSi,7.9,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.14043521365805e-07,0.003336999139558,False,False
-Nb5AlSn2,2.0,conventional_A15,Conventional / Alloys,False,False,850000,5.857784016587168e-07,0.000959111420208,False,False
-Zr0.2Ti0.8Pb1O3,0.05,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.961887637579719e-05,1.336724539159592e-07,False,False
-Nb4Rh2C,8.9,conventional_NbTi,Conventional / Alloys,False,False,760000,1.176977092559484e-07,0.0237574460124468,False,False
-La1Ce0.13Pr0.87Cu1O4,23.0,cuprate_electron_doped,Cuprates,False,False,230000,1.3783021215499222e-08,1.7323950027508297,False,False
-La0.01Mg0.99B2,40.0,MgB2_type,Mg-B related,False,False,560000,1.9296229701698908e-08,0.8838750014034846,False,False
-Nb0.15Si0.85,0.302,conventional_NbTi,Conventional / Alloys,False,False,760000,3.468574875423645e-06,2.7354805026123043e-05,False,False
-Mg0.88Al0.12B2,31.0,MgB2_type,Mg-B related,False,False,560000,2.4898360905417963e-08,0.5308774227179678,False,False
-Ba2Nd1Cu3O6.96,80.0,cuprate_YBCO,Cuprates,False,False,273400,4.710347500396859e-09,14.833030024799884,False,False
-La1Ce0.12Pr0.88Cu1O1,21.0,cuprate_electron_doped,Cuprates,False,False,230000,1.5095689902689624e-08,1.444208310421769,False,False
-Nb(NiSn2)2,3.4,conventional_A15,Conventional / Alloys,False,False,850000,3.4457553038748053e-07,0.0027718320044013,False,False
-Sr0.3Ca0.7Al1Si1,8.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.101179773487324e-07,0.0034220148202485,False,False
-CaSnRh,8.2,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.025541242426659e-07,0.0035952543205236,False,False
-Nb(BIr)2,7.2,conventional_NbTi,Conventional / Alloys,False,False,760000,1.454874461636029e-07,0.0155483651216418,False,False
-Yb(SiRh)2,0.0935,heavy_fermion_Yb,Heavy Fermion,False,False,5000,7.370599580480869e-08,0.0605801208511937,False,False
-Ti0.5Nb0.5N1,13.5,conventional_NbTi,Conventional / Alloys,False,False,760000,7.759330462058822e-08,0.0546622211307719,False,False
-GdNbN,14.8,conventional_NbTi,Conventional / Alloys,False,False,760000,7.077767651202304e-08,0.0656966415170605,False,False
-Na1Sn1.8As2,1.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.6539625458599063e-06,0.0001203052085243,False,False
-Ba1Fe1.85As2Ru0.15,14.0,iron_122,Iron-based,False,False,121500,1.196169341202254e-08,2.300119700852936,False,False
-Ba1.925La0.075Y1Cu4O8,74.0,cuprate_YBCO,Cuprates,False,False,273400,5.092267567996605e-09,12.6915113149694,False,False
-Sr2Ca2Cu3Bi2(PbO5)2,110.0,cuprate_BSCCO,Cuprates,False,False,304000,3.8091258631925125e-09,22.682197382796303,False,False
-Nb5SiB2,7.2,conventional_NbTi,Conventional / Alloys,False,False,760000,1.454874461636029e-07,0.0155483651216418,False,False
-Bi0.7Pb0.3,8.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.989088938301036e-07,0.0036834781401081,False,False
-Ba2Ca0.2Y0.8Cu3O6.95,73.0,cuprate_YBCO,Cuprates,False,False,273400,5.16202465796916e-09,12.350815156587284,False,False
-Mg(BO2)2,36.5,MgB2_type,Mg-B related,False,False,560000,2.1146553097752228e-08,0.7359640441373704,False,False
-Sr1Fe0.87Co0.13As1F1,4.0,iron_122,Iron-based,False,False,121500,4.186592694207889e-08,0.1877648735390152,False,False
-La1.85Eu0.15Cu1O4,20.0,cuprate_LSCO,Cuprates,False,False,245000,1.6884200988986545e-08,1.1544489814249597,False,False
-Nb0.9Bi1.2Se3,2.6500000000000004,conventional_NbTi,Conventional / Alloys,False,False,760000,3.952866461803549e-07,0.0021062576015958,False,False
-Sr0.12La1.68Eu0.2Cu1O4,5.0,cuprate_LSCO,Cuprates,False,False,245000,6.753680395594618e-08,0.0721530613390599,False,False
-Nb1B1.93,0.004,conventional_NbTi,Conventional / Alloys,False,False,760000,0.0001047509612377,2.9992988274771994e-08,False,False
-Ba2Y1Cu3B1O6.6,59.0,cuprate_YBCO,Cuprates,False,False,273400,6.386911864944894e-09,8.067777736926312,False,False
-Nb2Pd0.963S4.967,7.43,conventional_NbTi,Conventional / Alloys,False,False,760000,1.4098379708989782e-07,0.0165575991840996,False,False
-Hf23Zr20Ti20Nb21Re16,5.3,conventional_NbTi,Conventional / Alloys,False,False,760000,1.976433230901775e-07,0.0084250304063834,False,False
-AlVNi2,4.57,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.428761091443894e-07,0.0011166943331157,False,False
-Ba1.25La1.875Cu1O4,16.0,cuprate_LSCO,Cuprates,False,False,245000,2.110525123623318e-08,0.7388473481119743,False,False
-Nb2C11S2,7.6,conventional_NbTi,Conventional / Alloys,False,False,760000,1.3783021215499224e-07,0.0173239500275082,False,False
-Nb20.4Ge3.9Ru5.7,2.2,conventional_A15,Conventional / Alloys,False,False,850000,5.325258196897425e-07,0.0011605248184517,False,False
-Zr1Ag0.05Te3,4.5,chalcogenide,Chalcogenide,False,False,95000,2.909748923272057e-08,0.3887091280410451,False,False
-Ca0.83La0.17Fe2As2,31.0,iron_122,Iron-based,False,False,121500,5.402055089300503e-09,11.277627716937095,False,False
-La2Cu1O4.1,40.0,cuprate_LSCO,Cuprates,False,False,245000,8.442100494493273e-09,4.617795925699839,False,False
-Eu1Fe2As1.64P0.36,28.0,iron_122,Iron-based,False,False,121500,5.9808467060112694e-09,9.200478803411745,False,False
-Ba2Dy1Cu3O6.3,90.0,cuprate_YBCO,Cuprates,False,False,273400,4.1869755559083205e-09,18.773053625137354,False,False
-Sr1.94Pr0.006Cu1Bi2O6,10.0,cuprate_BSCCO,Cuprates,False,False,304000,4.190038449511763e-08,0.1874561767173249,False,False
-Nb2Te5Pd3,3.3,conventional_NbTi,Conventional / Alloys,False,False,760000,3.174271552660427e-07,0.0032662364231226,False,False
-Sr0.14La1.86Zn0.012Cu0.988O4,19.0,cuprate_LSCO,Cuprates,False,False,245000,1.7772843146301628e-08,1.0418902057360258,False,False
-Nb2Cu,1.45,conventional_NbTi,Conventional / Alloys,False,False,760000,7.224204223296142e-07,0.000630602578477,False,False
-LiNbO2,5.0,conventional_NbTi,Conventional / Alloys,False,False,760000,2.0950192247558814e-07,0.0074982470686929,False,False
-Ba2Y1Cu3O6.44,66.0,cuprate_YBCO,Cuprates,False,False,273400,5.709512121693162e-09,10.095731060629426,False,False
-K0.6Fe2H1.11Se2N0.37,44.0,iron_11,Iron-based,False,False,95000,2.975879580619149e-09,37.16251219197349,False,False
-Nb2PdSe5,5.5,conventional_NbTi,Conventional / Alloys,False,False,760000,1.904562931596256e-07,0.0090728789531185,False,False
-HfZrTiNbRe,5.3,conventional_NbTi,Conventional / Alloys,False,False,760000,1.976433230901775e-07,0.0084250304063834,False,False
-Ba2Ca0.22Y0.78Cu3O6.5,59.0,cuprate_YBCO,Cuprates,False,False,273400,6.386911864944894e-09,8.067777736926312,False,False
-FeSe2,8.0,iron_11,Iron-based,False,False,95000,1.6367337693405323e-08,1.2285127997346608,False,False
-Ba2Y1Cu3O6.353,18.0,cuprate_YBCO,Cuprates,False,False,273400,2.09348777795416e-08,0.7509221450054945,False,False
-Hf8Zr15Ta34Nb33,7.3,conventional_NbTi,Conventional / Alloys,False,False,760000,1.4349446744903297e-07,0.0159832634516259,False,False
-Sm1Fe1As1O0.89F0.11,45.0,iron_1111,Iron-based,False,False,138000,4.226793172753095e-09,18.421024367624607,False,False
-Mg44.1Al14.9Zn41,0.05,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.961887637579719e-05,1.336724539159592e-07,False,False
-Sr2Ca2Cu(BiO4)2,90.0,cuprate_BSCCO,Cuprates,False,False,304000,4.655598277235293e-09,15.183950314103312,False,False
-NbTe4,2.2,conventional_NbTi,Conventional / Alloys,False,False,760000,4.761407328990639e-07,0.0014516606324989,False,False
-TbNi2B2C,16.6,borocarbide,Conventional / Alloys,False,False,165000,1.369999096721308e-08,1.7534573625638887,False,False
-Ba1Y1Cu1O6.6,60.0,cuprate_YBCO,Cuprates,False,False,273400,6.280463333862479e-09,8.343579388949934,False,False
-SrSn4,4.8,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.168632955812207e-07,0.0012319253352894,False,False
-Sr1La1.875Cu1O4,27.0,cuprate_LSCO,Cuprates,False,False,245000,1.250681554739744e-08,2.103983268646989,False,False
-LaInPt,0.4,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.202359546974648e-06,8.555037050621386e-06,False,False
-Ho2Te5Pd0.08,2.8,chalcogenide,Chalcogenide,False,False,95000,4.6763821981158093e-08,0.1504928179674959,False,False
-Eu1Fe1.88As2Ir0.12,2.0,iron_122,Iron-based,False,False,121500,8.373185388415777e-08,0.0469412183847538,False,False
-Ta2Ni0.25C1S2,5.85,chalcogenide,Chalcogenide,False,False,95000,2.238268402516968e-08,0.6569184263893658,False,False
-Ba2Y1Cu3O6.333,17.0,cuprate_YBCO,Cuprates,False,False,273400,2.216634117833816e-08,0.66980401205737,False,False
-SnI,4.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.202359546974648e-07,0.0008555037050621,False,False
-AlB2,6.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.8168366442920913e-07,0.0022590644711797,False,False
-Ba2Ca1.9Tl1.1Cu2O6.75,103.0,cuprate_Tl_based,Cuprates,False,False,320000,4.2821036786017e-09,17.94822127361675,False,False
-Ca0.82La0.18Fe1As2,25.0,iron_122,Iron-based,False,False,121500,6.698548310732621e-09,7.334565372617783,False,False
-La(TiAl10)2,1.14,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.176266507710403e-06,6.948828844367218e-05,False,False
-In0.3Pb0.7,6.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.8168366442920913e-07,0.0022590644711797,False,False
-Lu5(Sn3Rh)6,4.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.202359546974648e-07,0.0008555037050621,False,False
-Li(SnAs)2,1.6,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.550589886743662e-06,0.0001368805928099,False,False
-Re0.3Te2Mo0.7,4.1,chalcogenide,Chalcogenide,False,False,95000,3.193626867005917e-08,0.3226765650553069,False,False
-BeAl,2.7,conventional_simple_metal,Conventional / Alloys,False,False,1800000,9.188680810332812e-07,0.0003897888756189,False,False
-Ba1Y1Cu3O6.6,60.0,cuprate_YBCO,Cuprates,False,False,273400,6.280463333862479e-09,8.343579388949934,False,False
-Ba2Y1Cu3O6.993,89.0,cuprate_YBCO,Cuprates,False,False,273400,4.234020225075828e-09,18.35819231663124,False,False
-AlSi,7.9,conventional_simple_metal,Conventional / Alloys,False,False,1800000,3.14043521365805e-07,0.003336999139558,False,False
-BaLaCuO,35.0,cuprate_LSCO,Cuprates,False,False,245000,9.648114850849454e-09,3.5355000056139385,False,False
-In5Co2,2.4,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.0337265911624414e-06,0.0003079813338223,False,False
-LaInPd,1.6,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.550589886743662e-06,0.0001368805928099,False,False
-Ta2Te6Pd,4.4,chalcogenide,Chalcogenide,False,False,95000,2.9758795806191493e-08,0.371625121919735,False,False
-NbNi2C,1.54,conventional_NbTi,Conventional / Alloys,False,False,760000,6.802010469986628e-07,0.0007113137099244,False,False
-Rb0.8Fe1.8Se2,31.4,iron_11,Iron-based,False,False,95000,4.170022342268872e-09,18.926007500412283,False,False
-CSO,5.15,chalcogenide,Chalcogenide,False,False,95000,2.54249905916976e-08,0.5091129801712897,False,False
-Sr0.095La1.905Cu1O4,23.5,cuprate_LSCO,Cuprates,False,False,245000,1.4369532756584296e-08,1.593861124979835,False,False
-Ba2Ca0.3Y0.7Cu3O7,78.0,cuprate_YBCO,Cuprates,False,False,273400,4.831125641432676e-09,14.100649167325392,False,False
-LaAlGe,2.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,9.923775275159438e-07,0.0003341811347898,False,False
-Mg(BC)2,22.0,MgB2_type,Mg-B related,False,False,560000,3.508405400308892e-08,0.2673721879245542,False,False
-Al24Si,3.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,8.269812729299533e-07,0.0004812208340974,False,False
-Na0.1Fe1Se1,8.4,iron_11,Iron-based,False,False,95000,1.5587940660386022e-08,1.3544353617074634,False,False
-Nb2Pd0.81Se5,6.5,conventional_NbTi,Conventional / Alloys,False,False,760000,1.6115532498122165e-07,0.0126720375460911,False,False
-CeGe3Rh,1.3,heavy_fermion_Ce,Heavy Fermion,False,False,7595,8.05246508705512e-09,5.075491099396936,False,False
-CsCSN,3.6,chalcogenide,Chalcogenide,False,False,95000,3.637186154090072e-08,0.2487738419462688,False,False
-Nb1.4Al0.5V1.4Ga0.5Mo0.2,10.2,conventional_A15,Conventional / Alloys,False,False,850000,1.148585101291602e-07,0.0249464880396119,False,False
-BaY(CuO2)3,31.0,cuprate_YBCO,Cuprates,False,False,273400,1.2155735484895121e-08,2.227272164661358,False,False
-Ce0.12Pr0.88Cu1O4,24.0,cuprate_electron_doped,Cuprates,False,False,230000,1.320872866485342e-08,1.88631289524476,False,False
-Sc3In1B0.85,0.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,4.961887637579719e-06,1.3367245391595916e-05,False,False
-Sr1.65La0.35Cu1Bi2O6,29.0,cuprate_BSCCO,Cuprates,False,False,304000,1.4448408446592289e-08,1.576506446192702,False,False
-Li0.6Fe2As2,18.0,iron_111,Iron-based,False,False,109000,8.346385069385638e-09,4.724315974171106,False,False
-Nb0.91Ni0.09B2,6.0,conventional_NbTi,Conventional / Alloys,False,False,760000,1.745849353963235e-07,0.0107974757789179,False,False
-MgGaB,32.0,MgB2_type,Mg-B related,False,False,560000,2.4120287127123643e-08,0.5656800008982303,False,False
-GdNi2B2C,16.5,borocarbide,Conventional / Alloys,False,False,165000,1.3783021215499221e-08,1.7323950027508304,False,False
-K0.3Tl0.5Fe1.6Se2,29.0,iron_11,Iron-based,False,False,95000,4.515127639560089e-09,16.143426009013275,False,False
-InSn9,3.7,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.705253564296918e-07,0.0007319903576437,False,False
-Ba2Ca2Tl0.2Cu3Hg0.8O8.33,138.0,cuprate_Tl_based,Cuprates,False,False,320000,3.1960628905505438e-09,32.21848675037774,False,False
-LiSnSe2,5.5,chalcogenide,Chalcogenide,False,False,95000,2.38070366449532e-08,0.5806642529995858,False,False
-Ba0.85La1.85Cu1O4,38.0,cuprate_LSCO,Cuprates,False,False,245000,8.886421573150814e-09,4.167560822944103,False,False
-Sr2CaCu2(BiO3)2,93.0,cuprate_BSCCO,Cuprates,False,False,304000,4.505417687647056e-09,16.213084724281437,False,False
-PbClF,10.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,2.48094381878986e-07,0.0053468981566383,False,False
-Ti5AlSn2,1.25,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.984755055031888e-06,8.354528369747446e-05,False,False
-Mn0.02Al0.98,1.5,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.6539625458599063e-06,0.0001203052085243,False,False
-Li2AlB4,3.8,conventional_simple_metal,Conventional / Alloys,False,False,1800000,6.52879952313121e-07,0.0007720920938185,False,False
-Hf8Zr14Ta34(TiNb3)11,7.3,conventional_NbTi,Conventional / Alloys,False,False,760000,1.4349446744903297e-07,0.0159832634516259,False,False
-BaSn5,4.4,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.638508679067861e-07,0.0010351594831251,False,False
-Nb3Ge2,23.0,conventional_A15,Conventional / Alloys,False,False,850000,5.0937252318149296e-08,0.1268424853225175,False,False
-Fe1Te0.3Se0.7,19.0,iron_11,Iron-based,False,False,95000,6.891510607749609e-09,6.9295800110033205,False,False
-GdFeAsO,56.0,iron_1111,Iron-based,False,False,138000,3.396530228105165e-09,28.52757156388681,False,False
-AlB6,4.7,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.278603869765658e-07,0.0011811298028014,False,False
-Ce1Zn0.35In4.65Co1,1.3,heavy_fermion_115,Heavy Fermion,False,False,7595,8.05246508705512e-09,5.075491099396936,False,False
-Ba2Ca2Cu3HgO9,134.0,cuprate_Hg_based,Cuprates,False,False,290000,2.982892651115503e-09,36.98797225849454,False,False
-Nb0.9Bi1.2S3,0.31,conventional_NbTi,Conventional / Alloys,False,False,760000,3.3790632657352924e-06,2.8823261732055888e-05,False,False
-Eu(SnAs)2,4.8,conventional_simple_metal,Conventional / Alloys,False,False,1800000,5.168632955812207e-07,0.0012319253352894,False,False
-Hf0.11Zr0.11Ti0.11Nb0.11Re0.56,4.4,conventional_NbTi,Conventional / Alloys,False,False,760000,2.3807036644953202e-07,0.0058066425299958,False,False
-Nb3Pd,3.5,conventional_NbTi,Conventional / Alloys,False,False,760000,2.9928846067941164e-07,0.0036741410636595,False,False
-Sn0.4Sb0.6,3.0,conventional_simple_metal,Conventional / Alloys,False,False,1800000,8.269812729299533e-07,0.0004812208340974,False,False
-Nb2Pd1.2Se5,5.5,conventional_NbTi,Conventional / Alloys,False,False,760000,1.904562931596256e-07,0.0090728789531185,False,False
-Na(SnAs)2,1.3,conventional_simple_metal,Conventional / Alloys,False,False,1800000,1.908418322146046e-06,9.036257884718838e-05,False,False
-NbGe,2.93,conventional_A15,Conventional / Alloys,False,False,850000,3.9984873833359524e-07,0.002058468907836,False,False
-Li0.12Mo1S2,3.7,chalcogenide,Chalcogenide,False,False,95000,3.5388838256011514e-08,0.2627865660682423,False,False
-K0.55Ba0.45Fe2As2,34.0,iron_122,Iron-based,False,False,121500,4.9254031696563414e-09,13.566012113193848,False,False
-Ba1Fe2As1.74P0.26,31.0,iron_122,Iron-based,False,False,121500,5.402055089300503e-09,11.277627716937095,False,False
-Na1Fe0.955Co0.045As1,20.0,iron_111,Iron-based,False,False,109000,7.511746562447076e-09,5.832488857001363,False,False
+material,critical_temp
+Cs1V3Sn0.35Sb4.65,4.1
+Ba2Ca0.2Y0.8Zn0.06Cu2.94O6.45,31
+Bi0.75Pb0.25,8
+Ce0.1Nd1.9Cu1O4,2.4
+Nb(BRh)2,7.6
+Nb5Se4,1.85
+SmFeAsO6,55
+Nb5Re24,8.7
+Ba2Ca0.83Tl1.17Cu2O6.75,103
+CaSn6,1.3
+K0.33Ba0.67Fe1.84Co0.16As2,28
+NaFeAs3,10
+CrGeTe3,6.5
+Mg2B3O2,18.3
+Ba2CuHgO6,97
+TaTe2,2.5
+Rb0.82Fe1.68Se2,32
+Ba2Y1Zn0.06Cu2.94O6.6,32
+Al2W3C,10
+Ba2Ca0.15Y0.85Cu3O7,75
+Ca2.8Ce0.2Sn13Rh4,8
+Ce0.15Nd0.85Cu1O4,22
+InAs,12.3
+Sr0.2La1.45Nd0.4Cu1O4,12
+Hf(VGa2)2,3.9
+SrCaCuBiO5,110
+Ba2YCu2O7,90
+Sr0.154La1.846Cu1O4,35
+NbBRu,3.1
+LaFeAsO2,26
+BaYCu3O7,100
+AlAuO2,3
+K0.8Fe1Se2,31
+Sr0.126La1.874Cu1O4,32
+NbGe2,2
+Sr0.163La1.837Cu1O4,38.5
+Ca0.73La0.27Fe2As2,44
+Pr(Sn3Os)4,1.85
+LaAlSi,2.5
+In0.12Au0.88,0.1
+Nb1Sn0.14Se1.71,8.6
+Nb5(SeS)2,3.4
+Nb5.2Re23.8,8.8
+SnSe2,4.8
+Sr0.16La1.85Cu1O4,38
+AlCl3,1.17
+Ba2Ca1Tl0.75Cu2.25O7,100
+SrSn3,5.4
+BaY2CuO5,60
+Y(Sn2Pd)2,4.9
+WS2,8.8
+La2AgBi3(S3O)2,0.5
+Nb1Sn0.13Se1.7,5
+SrLaAlO4,6.3
+Ba2Sm1Al0.15Cu2.85O7,56.5
+NdFeAsO3,41
+Nb5Ir3O,10.5
+Nb0.99B2,0.13
+KMoS2,4.6
+HfGeTe4,6.5
+YNi2(BC19)2,15
+Y0.96Sn0.96Pd2.08,5
+NbSi,0.555
+MgAl2O4,10.8
+VGa41Mo7,9.2
+Ce1Al0.9Si1.1,17
+Nb5Pt3O,3.8
+In0.3Au0.7,0.45
+La1Bi1Se1.93O0.48F0.52,3.7
+La(Sn3Os)4,0.74
+NbTe4Ir,0.4
+Nb0.9Ni0.1B2,5.3
+NaAlGe,1.7
+SN4,50
+Sc3In1B0.93,4
+Ba2Cu4HgO6,92
+K0.1Ba0.9Bi0.25Pb0.75O3,12
+YbIn5Co,0.02
+Nb3N5,9.25
+Ba2Ca2Tl0.8Cu3Hg0.2O8.33,139
+Sr2Ca2Cu3Bi2Pb0.5O11,108
+Zr0.3Nb0.7Ga1Ni2,1.8
+Tl0.6Bi2Te3,2.3
+Sr3SnO,5
+Ba1.89Sm1.11Cu3O6.95,94.5
+TiNbN,14
+La0.6Y0.4Ni2B2C1,1.9
+Fe0.9Ni0.1Te0.5Se0.5,2
+YInGe2O7,9.26
+BaYCuO,91
+Sr0.45La1.55Cu1O4,50
+SrLaCuO,40
+La1.9Ce0.1Cu1O4,28
+BaLaTlCuO5,52
+K0.73Fe1.67Se2,32
+CePrCuO,21
+Al20.25V2Ga0.05,1.74
+K0.37Tl0.63Fe2Se2,29
+Ba2Y1Cu1O6.6,63.5
+In2Rh,2.2
+La0.2Ce0.8Al3,2.3
+Fe0.99Te0.45Se0.55,14
+NbAs2,2.63
+Ba2Ca0.06Y0.94Cu4O8,88
+BaAlSi,7.9
+Nb5AlSn2,2
+Zr0.2Ti0.8Pb1O3,0.05
+Nb4Rh2C,8.9
+La1Ce0.13Pr0.87Cu1O4,23
+La0.01Mg0.99B2,40
+Nb0.15Si0.85,0.302
+Mg0.88Al0.12B2,31
+Ba2Nd1Cu3O6.96,80
+La1Ce0.12Pr0.88Cu1O1,21
+Nb(NiSn2)2,3.4
+Sr0.3Ca0.7Al1Si1,8
+CaSnRh,8.2
+Nb(BIr)2,7.2
+Yb(SiRh)2,0.0935
+Ti0.5Nb0.5N1,13.5
+GdNbN,14.8
+Na1Sn1.8As2,1.5
+Ba1Fe1.85As2Ru0.15,14
+Ba1.925La0.075Y1Cu4O8,74
+Sr2Ca2Cu3Bi2(PbO5)2,110
+Nb5SiB2,7.2
+Bi0.7Pb0.3,8.3
+Ba2Ca0.2Y0.8Cu3O6.95,73
+Mg(BO2)2,36.5
+Sr1Fe0.87Co0.13As1F1,4
+La1.85Eu0.15Cu1O4,20
+Nb0.9Bi1.2Se3,2.65
+Sr0.12La1.68Eu0.2Cu1O4,5
+Nb1B1.93,0.004
+Ba2Y1Cu3B1O6.6,59
+Nb2Pd0.963S4.967,7.43
+Hf23Zr20Ti20Nb21Re16,5.3
+AlVNi2,4.57
+Ba1.25La1.875Cu1O4,16
+Nb2C11S2,7.6
+Nb20.4Ge3.9Ru5.7,2.2
+Zr1Ag0.05Te3,4.5
+Ca0.83La0.17Fe2As2,31
+La2Cu1O4.1,40
+Eu1Fe2As1.64P0.36,28
+Ba2Dy1Cu3O6.3,90
+Sr1.94Pr0.006Cu1Bi2O6,10
+Nb2Te5Pd3,3.3
+Sr0.14La1.86Zn0.012Cu0.988O4,19
+Nb2Cu,1.45
+LiNbO2,5
+Ba2Y1Cu3O6.44,66
+K0.6Fe2H1.11Se2N0.37,44
+Nb2PdSe5,5.5
+HfZrTiNbRe,5.3
+Ba2Ca0.22Y0.78Cu3O6.5,59
+FeSe2,8
+Ba2Y1Cu3O6.353,18
+Hf8Zr15Ta34Nb33,7.3
+Sm1Fe1As1O0.89F0.11,45
+Mg44.1Al14.9Zn41,0.05
+Sr2Ca2Cu(BiO4)2,90
+NbTe4,2.2
+TbNi2B2C,16.6
+Ba1Y1Cu1O6.6,60
+SrSn4,4.8
+Sr1La1.875Cu1O4,27
+LaInPt,0.4
+Ho2Te5Pd0.08,2.8
+Eu1Fe1.88As2Ir0.12,2
+Ta2Ni0.25C1S2,5.85
+Ba2Y1Cu3O6.333,17
+SnI,4
+AlB2,6.5
+Ba2Ca1.9Tl1.1Cu2O6.75,103
+Ca0.82La0.18Fe1As2,25
+La(TiAl10)2,1.14
+In0.3Pb0.7,6.5
+Lu5(Sn3Rh)6,4
+Li(SnAs)2,1.6
+Re0.3Te2Mo0.7,4.1
+BeAl,2.7
+Ba1Y1Cu3O6.6,60
+Ba2Y1Cu3O6.993,89
+AlSi,7.9
+BaLaCuO,35
+In5Co2,2.4
+LaInPd,1.6
+Ta2Te6Pd,4.4
+NbNi2C,1.54
+Rb0.8Fe1.8Se2,31.4
+CSO,5.15
+Sr0.095La1.905Cu1O4,23.5
+Ba2Ca0.3Y0.7Cu3O7,78
+LaAlGe,2.5
+Mg(BC)2,22
+Al24Si,3
+Na0.1Fe1Se1,8.4
+Nb2Pd0.81Se5,6.5
+CeGe3Rh,1.3
+CsCSN,3.6
+Nb1.4Al0.5V1.4Ga0.5Mo0.2,10.2
+BaY(CuO2)3,31
+Ce0.12Pr0.88Cu1O4,24
+Sc3In1B0.85,0.5
+Sr1.65La0.35Cu1Bi2O6,29
+Li0.6Fe2As2,18
+Nb0.91Ni0.09B2,6
+MgGaB,32
+GdNi2B2C,16.5
+K0.3Tl0.5Fe1.6Se2,29
+InSn9,3.7
+Ba2Ca2Tl0.2Cu3Hg0.8O8.33,138
+LiSnSe2,5.5
+Ba0.85La1.85Cu1O4,38
+Sr2CaCu2(BiO3)2,93
+PbClF,10
+Ti5AlSn2,1.25
+Mn0.02Al0.98,1.5
+Li2AlB4,3.8
+Hf8Zr14Ta34(TiNb3)11,7.3
+BaSn5,4.4
+Nb3Ge2,23
+Fe1Te0.3Se0.7,19
+GdFeAsO,56
+AlB6,4.7
+Ce1Zn0.35In4.65Co1,1.3
+Ba2Ca2Cu3HgO9,134
+Nb0.9Bi1.2S3,0.31
+Eu(SnAs)2,4.8
+Hf0.11Zr0.11Ti0.11Nb0.11Re0.56,4.4
+Nb3Pd,3.5
+Sn0.4Sb0.6,3
+Nb2Pd1.2Se5,5.5
+Na(SnAs)2,1.3
+NbGe,2.93
+Li0.12Mo1S2,3.7
+K0.55Ba0.45Fe2As2,34
+Ba1Fe2As1.74P0.26,31
+Na1Fe0.955Co0.045As1,20
