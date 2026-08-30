@@ -7,7 +7,7 @@ This release provides the full pipeline for predicting superconducting critical 
 - **Feature selection**: `SHAP_feature_selection.ipynb` implements SHAP-based selection on the UCI Superconductivity Dataset (21,263 compounds, 81 features).
 - **Evaluation**: `evaluation/` contains statistical testing scripts.
 - **External validation**: `External_validation_.ipynb` tests the trained model on 240 out-of-distribution compounds from Stanev et al.
-- **Data**: `train_raw.csv`, `unique_m - Copy.csv`, `top50_train.csv`, `top50_test.csv`, and `stanev_240_unseen_compounds.csv` provide the training, test, and external validation splits. `stanev_top50_features.csv` has computed 50 features for 240 unseen compounds of stanev's dataset.
+- **Data**: `train_raw.csv`, `unique_m - Copy.csv` has raw data from UCI Superconductivity Dataset. `top50_train.csv` and `top50_test.csv` provide the training and test dataset that has been used to train and validate models. `stanev_240_unseen_compounds.csv` has 240 compound extracted from stanev's dataset to perform external validation. `stanev_top50_features.csv` has computed 50 features for 240 unseen compounds of stanev's dataset.
 
 ## Results
 
