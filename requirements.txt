@@ -1,0 +1,11 @@
+Python 3.14.3
+numpy>=2.3.2,<3
+pandas>=2.3.3,<4
+scipy>=1.16.1,<2
+scikit-learn>=1.7.2,<2
+xgboost>=3.0,<4
+shap>=0.50,<1
+matplotlib>=3.10.5,<4
+seaborn>=0.13.2,<1
+joblib>=1.5,<2
+jupyterlab>=4.4,<5
