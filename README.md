@@ -23,38 +23,57 @@ The meta-learner receives the out-of-fold predictions of the base learners and t
 
 | Evaluation set | Compounds | R² | RMSE (K) | MAE (K) |
 |---|---:|---:|---:|---:|
-| Held-out test (UCI) | 4,253 | 0.932 | 8.825 | 4.963 |
+| Held-out test (UCI) | 4,253 | 0.932 | 8.826 | 4.964 |
 | External validation (Stanev et al.) | 240 | 0.877 | 10.556 | 6.626 |
 
-The external set shares no exact composition with the UCI data. The two highest-ranked features are `range_ThermalConductivity` and `range_atomic_radius`.
+No external composition is identical to a UCI composition, but 16 of the 240 differ from one by less than 0.001 in every atomic fraction. The random train/test split also places repeated compositions on both sides: 36% of test rows have a composition that appears in training. The two highest-ranked features are `range_ThermalConductivity` and `range_atomic_radius`.
 
-### Statistical comparison
+### Composition-grouped evaluation
 
-The table reports the mean RMSE over identical 10-fold splits of the training set (17,010 compounds). The baseline is our replication of Shams et al. (2023) with 81 features.
+The UCI data repeat compositions, so a random split puts 36.2% of test compounds in training under the same composition. `grouped_split_evaluation.py` repeats the evaluation over five seeds, with and without grouping by composition. Values are mean ± standard deviation.
 
-| Comparison | Proposed (K) | Baseline (K) | Folds won | Notebook |
+| Split | Held-out R² | Held-out RMSE (K) | Held-out MAE (K) | External R² | External RMSE (K) |
+|---|---:|---:|---:|---:|---:|
+| Random | 0.929 ± 0.004 | 9.12 ± 0.27 | 5.07 ± 0.09 | 0.868 ± 0.005 | 10.94 ± 0.20 |
+| Grouped | 0.923 ± 0.009 | 9.51 ± 0.52 | 5.33 ± 0.14 | 0.871 ± 0.011 | 10.83 ± 0.49 |
+
+These runs are separate from the single-split results above, which use seed 42. Per-seed values are in `grouped_split_results.csv`.
+
+### Cross-validated comparison
+
+`nested_cv_comparison.py` repeats the SHAP ranking inside each of 10 folds of the training set (17,010 compounds), so validation compounds never influence feature selection. The baseline is our replication of Shams et al. (2023). Intervals use the Nadeau-Bengio correction for overlapping training sets.
+
+| Comparison | Proposed (K) | Baseline (K) | Folds won | 95% CI of RMSE reduction (K) |
 |---|---:|---:|---:|---|
-| Full framework vs. baseline with its original hyperparameters | 10.04 | 10.66 | 10/10 | `paired_t-test.ipynb` |
-| SHAP selection only (same models and hyperparameters) | 9.95 | 10.41 | 10/10 | `SHAP_improvement.ipynb` |
+| Full framework vs. Shams replication | 9.357 | 10.657 | 10/10 | [0.98, 1.62] |
+| SHAP-only, nested selection (50 vs. 81 features, RF meta-learner) | 9.792 | 9.716 | 2/10 | [-0.24, 0.09] |
+| SHAP-only, selection on all training data (50 vs. 81 features) | 9.765 | 9.716 | 3/10 | [-0.21, 0.11] |
 
-SHAP ranking uses the full training set before cross-validation. These fold scores may therefore carry a small selection bias. The held-out and external sets play no part in the ranking.
+SHAP selection removes 31 descriptors without a detectable change in accuracy. Selection on the full training set differs from nested selection by 0.026 K, so selection bias is negligible. Fold values are in `nested_cv_results.csv`.
 
 ## Repository structure
 
 ```
 ├── SHAP_feature_selection.ipynb      # SHAP ranking, top-50 selection, SHAP figures
 ├── stacking_ensemble.ipynb           # Hyperparameter search and stacking ensemble
+├── grouped_split_evaluation.py       # Random vs. composition-grouped splits, five seeds
+├── nested_cv_comparison.py           # Cross-validation with SHAP selection repeated inside each fold
+├── shams_replication_check.py        # Held-out RMSE of the Shams et al. replication
+├── nadeau_bengio_test.py             # Paired, Nadeau-Bengio and Wilcoxon tests on fold scores
 ├── External_validation_.ipynb        # Evaluation on unseen compounds
 ├── evaluation/
-│   ├── paired_t-test.ipynb           # Framework vs. replicated baseline
-│   ├── SHAP_improvement.ipynb        # Effect of feature selection alone
-│   └── ttest_results_fair_.csv       # Fold-wise RMSE values
+│   ├── paired_t-test.ipynb           # Superseded by nested_cv_comparison.py
+│   ├── SHAP_improvement.ipynb        # Superseded by nested_cv_comparison.py
+│   └── ttest_results_fair_.csv       # Superseded fold values
 ├── train_raw.csv                     # UCI features and measured Tc
 ├── unique_m.csv                      # UCI chemical compositions
 ├── top50_train.csv                   # Training split, 50 features
 ├── top50_test.csv                    # Test split, 50 features
 ├── stanev_240_unseen_compounds.csv   # External compounds and measured Tc
 ├── stanev_top50_features.csv         # External compounds, 50 features
+├── grouped_split_results.csv         # Per-seed results (output of the script above)
+├── grouped_split_summary.csv         # Mean and standard deviation over seeds
+├── nested_cv_results.csv             # Fold-wise RMSE from nested_cv_comparison.py
 ├── requirements.txt
 └── LICENSE
 ```
@@ -74,15 +93,12 @@ The last command creates the folder for the tuned base learners. On Windows, use
 
 ## Usage
 
-Start JupyterLab with `jupyter lab` and run the notebooks in this order.
+Run steps 1 and 2 in JupyterLab (`jupyter lab`) and steps 3 and 4 from the repository root.
 
 1. `stacking_ensemble.ipynb` tunes the base learners, trains the ensemble, and saves the model and scaler.
 2. `External_validation_.ipynb` loads both files and evaluates the external compounds.
-3. For the statistical tests, first copy the inputs, then run the notebooks in `evaluation/`.
-
-```bash
-cp train_raw.csv top50_train.csv evaluation/
-```
+3. `python grouped_split_evaluation.py` runs the grouped-split comparison.
+4. `python nested_cv_comparison.py` runs the cross-validated comparison (several hours on one core).
 
 `SHAP_feature_selection.ipynb` reproduces the feature ranking and figures. It overwrites `top50_train.csv` and `top50_test.csv`. Lower-ranked features can change across library versions. To restore the published split, run `git checkout -- top50_train.csv top50_test.csv`.
 
@@ -99,7 +115,7 @@ The datasets remain under their original licenses.
 
 ```bibtex
 @unpublished{kabir2026tc,
-  author = {Kabir, Naima and Rifat, Md. Morshedus Sanbim and Islam, Md. Rafiqul},
+  author = {Kabir, Naima and Islam, Mohammed Rafiqul and Rifat, Md. Morshedus Sanbim},
   title  = {Interpretable Machine Learning Framework for Predicting Critical Temperatures
             of Superconductors: A Stacking Ensemble Approach with {SHAP} Analysis},
   note   = {Manuscript, University of Chittagong},
