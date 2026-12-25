@@ -56,10 +56,10 @@ SHAP selection removes 31 descriptors without a detectable change in accuracy. S
 ```
 ├── SHAP_feature_selection.ipynb      # SHAP ranking, top-50 selection, SHAP figures
 ├── stacking_ensemble.ipynb           # Hyperparameter search and stacking ensemble
-├── grouped_split_evaluation.py       # Random vs. composition-grouped splits, five seeds
-├── nested_cv_comparison.py           # Cross-validation with SHAP selection repeated inside each fold
-├── shams_replication_check.py        # Held-out RMSE of the Shams et al. replication
-├── nadeau_bengio_test.py             # Paired, Nadeau-Bengio and Wilcoxon tests on fold scores
+├── grouped_split_evaluation.ipynb    # Random vs. composition-grouped splits, five seeds
+├── nested_cv_comparison.ipynb        # Cross-validation with SHAP selection repeated inside each fold
+├── shams_replication_check.ipynb     # Held-out RMSE of the Shams et al. replication
+├── nadeau_bengio_test.ipynb          # Paired, Nadeau-Bengio and Wilcoxon tests on fold scores
 ├── External_validation_.ipynb        # Evaluation on unseen compounds
 ├── train_raw.csv                     # UCI features and measured Tc
 ├── unique_m.csv                      # UCI chemical compositions
@@ -67,9 +67,10 @@ SHAP selection removes 31 descriptors without a detectable change in accuracy. S
 ├── top50_test.csv                    # Test split, 50 features
 ├── stanev_240_unseen_compounds.csv   # External compounds and measured Tc
 ├── stanev_top50_features.csv         # External compounds, 50 features
+├── superconductivity_datasets.xlsx   # collected from stanev et al., source of 240 compounds for external validation
 ├── grouped_split_results.csv         # Per-seed results (output of the script above)
 ├── grouped_split_summary.csv         # Mean and standard deviation over seeds
-├── nested_cv_results.csv             # Fold-wise RMSE from nested_cv_comparison.py
+├── nested_cv_results.csv             # Fold-wise RMSE from nested_cv_comparison.ipynb
 ├── requirements.txt
 └── LICENSE
 ```
@@ -89,7 +90,14 @@ The last command creates the folder for the tuned base learners. On Windows, use
 
 ## Usage
 
-Run steps 1 and 2 in JupyterLab (`jupyter lab`) and steps 3 and 4 from the repository root.
+```
+jupyter notebook notebooks/SHAP_Feature_selection.ipynb
+jupyter notebook notebooks/stacking_ensemble.ipynb
+jupyter notebook notebooks/External_validation.ipynb
+jupyter notebook notebooks/grouped_split_evaluation.ipynb
+jupyter notebook notebooks/nested_cv_comparison.ipynb
+jupyter notebook notebooks/nadeau_bengio_test.ipynb
+```
 
 1. `stacking_ensemble.ipynb` tunes the base learners, trains the ensemble, and saves the model and scaler.
 2. `External_validation_.ipynb` loads both files and evaluates the external compounds.
