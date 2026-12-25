@@ -63,6 +63,7 @@ SHAP selection removes 31 descriptors without a detectable change in accuracy. S
 ├── External_validation_.ipynb        # Evaluation on unseen compounds
 ├── train_raw.csv                     # UCI features and measured Tc
 ├── unique_m.csv                      # UCI chemical compositions
+├── Final_dataset_81.csv              # UCI features with chemical compositions
 ├── top50_train.csv                   # Training split, 50 features
 ├── top50_test.csv                    # Test split, 50 features
 ├── stanev_240_unseen_compounds.csv   # External compounds and measured Tc
