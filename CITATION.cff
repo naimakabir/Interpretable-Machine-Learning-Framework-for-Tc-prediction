@@ -1,0 +1,68 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it using the metadata below."
+type: software
+title: "Interpretable Machine Learning Framework for Tc Prediction"
+abstract: >-
+  Code and data for an interpretable stacking ensemble that predicts the critical
+  temperature (Tc) of superconductors from compositional descriptors. SHAP analysis
+  selects 50 of 81 features. Five base regressors (Ridge, Lasso, KNN, SVR, MLP) feed
+  an XGBoost meta-learner. The repository includes held-out, composition-grouped,
+  nested cross-validation and external-validation evaluations.
+authors:
+  - family-names: Kabir
+    given-names: Naima
+    affiliation: "Department of Physics, University of Chittagong, Chattogram-4331, Bangladesh"
+  - family-names: Islam
+    given-names: Mohammed Rafiqul
+    affiliation: "Department of Physics, University of Chittagong, Chattogram-4331, Bangladesh"
+  - family-names: Rifat
+    given-names: Md. Morshedus Sanbim
+    affiliation: "Department of Physics, University of Chittagong, Chattogram-4331, Bangladesh"
+repository-code: "https://github.com/naimakabir/Interpretable-Machine-Learning-Framework-for-Tc-prediction"
+license: MIT
+keywords:
+  - superconductivity
+  - critical temperature
+  - machine learning
+  - stacking ensemble
+  - SHAP
+  - interpretability
+# After you publish a release on Zenodo, add the lines below.
+# After the paper is published, add a preferred-citation block for it.
+#   version: "1.0.0"
+#   date-released: "YYYY-MM-DD"
+#   doi: "10.5281/zenodo.XXXXXXX"
+references:
+  - type: article
+    title: "A data-driven statistical model for predicting the critical temperature of a superconductor"
+    authors:
+      - family-names: Hamidieh
+        given-names: Kam
+    journal: "Computational Materials Science"
+    volume: 154
+    start: 346
+    end: 354
+    year: 2018
+    doi: "10.1016/j.commatsci.2018.07.052"
+  - type: article
+    title: "Machine learning modeling of superconducting critical temperature"
+    authors:
+      - family-names: Stanev
+        given-names: Valentin
+      - family-names: Oses
+        given-names: Corey
+      - family-names: Kusne
+        given-names: A. Gilad
+      - family-names: Rodriguez
+        given-names: Efrain
+      - family-names: Paglione
+        given-names: Johnpierre
+      - family-names: Curtarolo
+        given-names: Stefano
+      - family-names: Takeuchi
+        given-names: Ichiro
+    journal: "npj Computational Materials"
+    volume: 4
+    issue: 29
+    year: 2018
+    doi: "10.1038/s41524-018-0085-8"
