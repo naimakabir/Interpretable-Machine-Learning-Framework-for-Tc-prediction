@@ -26,7 +26,7 @@ The meta-learner receives the out-of-fold predictions of the base learners and t
 | Held-out test (UCI) | 4,253 | 0.932 | 8.826 | 4.964 |
 | External validation (Stanev et al.) | 240 | 0.877 | 10.556 | 6.626 |
 
-No external composition is identical to a UCI composition, but 16 of the 240 differ from one by less than 0.001 in every atomic fraction. The random train/test split also places repeated compositions on both sides: 36% of test rows have a composition that appears in training. The two highest-ranked features are `range_ThermalConductivity` and `range_atomic_radius`.
+No external composition is identical to a UCI composition, but 16 of the 240 differ from one by less than 0.001 in every atomic fraction. The two highest-ranked features are `range_ThermalConductivity` and `range_atomic_radius`.
 
 ### Composition-grouped evaluation
 
@@ -61,10 +61,6 @@ SHAP selection removes 31 descriptors without a detectable change in accuracy. S
 ├── shams_replication_check.py        # Held-out RMSE of the Shams et al. replication
 ├── nadeau_bengio_test.py             # Paired, Nadeau-Bengio and Wilcoxon tests on fold scores
 ├── External_validation_.ipynb        # Evaluation on unseen compounds
-├── evaluation/
-│   ├── paired_t-test.ipynb           # Superseded by nested_cv_comparison.py
-│   ├── SHAP_improvement.ipynb        # Superseded by nested_cv_comparison.py
-│   └── ttest_results_fair_.csv       # Superseded fold values
 ├── train_raw.csv                     # UCI features and measured Tc
 ├── unique_m.csv                      # UCI chemical compositions
 ├── top50_train.csv                   # Training split, 50 features
@@ -97,8 +93,8 @@ Run steps 1 and 2 in JupyterLab (`jupyter lab`) and steps 3 and 4 from the repos
 
 1. `stacking_ensemble.ipynb` tunes the base learners, trains the ensemble, and saves the model and scaler.
 2. `External_validation_.ipynb` loads both files and evaluates the external compounds.
-3. `python grouped_split_evaluation.py` runs the grouped-split comparison.
-4. `python nested_cv_comparison.py` runs the cross-validated comparison (several hours on one core).
+3. `grouped_split_evaluation.ipynb` runs the grouped-split comparison.
+4. `nested_cv_comparison.ipynb` runs the cross-validated comparison (several hours on one core).
 
 `SHAP_feature_selection.ipynb` reproduces the feature ranking and figures. It overwrites `top50_train.csv` and `top50_test.csv`. Lower-ranked features can change across library versions. To restore the published split, run `git checkout -- top50_train.csv top50_test.csv`.
 
