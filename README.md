@@ -105,9 +105,7 @@ jupyter notebook notebooks/nadeau_bengio_test.ipynb
 3. `grouped_split_evaluation.ipynb` runs the grouped-split comparison.
 4. `nested_cv_comparison.ipynb` runs the cross-validated comparison (several hours on one core).
 
-`SHAP_feature_selection.ipynb` reproduces the feature ranking and figures. It overwrites `top50_train.csv` and `top50_test.csv`. Lower-ranked features can change across library versions. To restore the published split, run `git checkout -- top50_train.csv top50_test.csv`.
-
-Hyperparameter search and SVR training take the most time.
+`SHAP_feature_selection.ipynb` reproduces the feature ranking and figures. It overwrites `top50_train.csv` and `top50_test.csv`. Lower-ranked features can change across library versions.
 
 The trained ensemble (`stacking_model_50features.pkl`) and its scaler (`standard_scaler.pkl`) are attached to the v1.1.1 release. You can also recreate them by running `stacking_ensemble.ipynb`. Download both files into the repository root before running `External_validation_.ipynb`.
 
