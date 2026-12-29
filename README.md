@@ -109,6 +109,10 @@ jupyter notebook notebooks/nadeau_bengio_test.ipynb
 
 Hyperparameter search and SVR training take the most time.
 
+The trained ensemble (`stacking_model_50features.pkl`) and its scaler (`standard_scaler.pkl`) are attached to the v1.1.1 release. You can also recreate them by running `stacking_ensemble.ipynb`. Download both files into the repository root before running `External_validation_.ipynb`.
+
+The files were created with Python 3.14.3, scikit-learn 1.8.0 and XGBoost 3.2.0. Pickle files load reliably only with matching versions, so install the packages in `requirements.txt`.
+
 ## Data sources
 
 - **UCI Superconductivity Data.** K. Hamidieh, “A data-driven statistical model for predicting the critical temperature of a superconductor,” *Comput. Mater. Sci.* **154**, 346 (2018). The data derive from the NIMS SuperCon database.
