@@ -30,7 +30,7 @@ No external composition is identical to a UCI composition, but 16 of the 240 dif
 
 ### Composition-grouped evaluation
 
-The UCI data repeat compositions, so a random split puts 36.2% of test compounds in training under the same composition. `grouped_split_evaluation.py` repeats the evaluation over five seeds, with and without grouping by composition. Values are mean ± standard deviation.
+The UCI data repeat compositions, so a random split puts 36.2% of test compounds in training under the same composition. `grouped_split_evaluation.ipynb` repeats the evaluation over five seeds, with and without grouping by composition. Values are mean ± standard deviation.
 
 | Split | Held-out R² | Held-out RMSE (K) | Held-out MAE (K) | External R² | External RMSE (K) |
 |---|---:|---:|---:|---:|---:|
@@ -41,7 +41,7 @@ These runs are separate from the single-split results above, which use seed 42. 
 
 ### Cross-validated comparison
 
-`nested_cv_comparison.py` repeats the SHAP ranking inside each of 10 folds of the training set (17,010 compounds), so validation compounds never influence feature selection. The baseline is our replication of Shams et al. (2023). Intervals use the Nadeau-Bengio correction for overlapping training sets.
+`nested_cv_comparison.ipynb` repeats the SHAP ranking inside each of 10 folds of the training set (17,010 compounds), so validation compounds never influence feature selection. The baseline is our replication of Shams et al. (2023). Intervals use the Nadeau-Bengio correction for overlapping training sets.
 
 | Comparison | Proposed (K) | Baseline (K) | Folds won | 95% CI of RMSE reduction (K) |
 |---|---:|---:|---:|---|
